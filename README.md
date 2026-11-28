@@ -3,10 +3,6 @@
 ### DevOps Engineer | AWS Certified | Cloud | Automation | Monitoring
 
 <p align="center">
-  <img src="https://github.com/gaikwadsunayana/gaikwadsunayana/blob/master/Banner.png" alt="Sunayana Gaikwad - DevOps Engineer Banner" width="100%">
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/sunayana-gaikwad/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
   <a href="https://github.com/gaikwadsunayana"><img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" alt="GitHub"></a>
   <a href="https://medium.com/@Sunayanagaikwad"><img src="https://img.shields.io/badge/Medium-Read%20Articles-black?style=for-the-badge&logo=medium" alt="Medium"></a>
