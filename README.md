@@ -1,101 +1,193 @@
-<h1 align="center"> Hello Developers, Professionals & Curious Minds 👋 I'm <span style="color:#ff69b4;">Sunayana Gaikwad!</span></h1>
-<div align="center">
-  <img src="https://github.com/gaikwadsunayana/gaikwadsunayana/blob/master/Banner.png" alt="Naina's DevOps Banner">
-</div>
 
-<h2 align="center">💡 About Me</h2> <p align="center"> A <strong>DevOps enthusiast</strong> with hands-on experience in applying modern DevOps practices to streamline development and operations.<br> I enjoy building resilient infrastructure, automating everything that can be automated, and deploying systems that scale with confidence.<br> Whether it’s a pipeline, a script, or a production rollout — I believe in doing it smart, secure, and efficiently ⚙️<br> 🌍 Based in India | 💭 Thinking in YAML, Bash & Dockerfiles </p>
+<h1 align="center">Hi, I'm Sunayana Gaikwad 👋</h1>
 
----
+<h3 align="center">DevOps Engineer | AWS Certified | Cloud | CI/CD | Automation</h3>
 
-<!-- Right-side DevOps GIF -->
-<img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
-
-<!-- Profile Views Counter with style -->
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=gaikwadsunayana&label=Profile%20Views&color=ff69b4&style=for-the-badge" alt="Profile Views" />
-</p>
-
-<!-- Quick Info -->
-- 👨‍💻 All of my projects are available at  https://github.com/gaikwadsunayana
-
---- 
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/sunayana-gaikwad/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-  <a href="https://medium.com/@Sunayanagaikwad" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="https://medium.com/@sunayanagaikwad" height="30" width="40" /></a>
-</p>
-
----
-<h3 align="left">Languages</h3>
-<p align="left">
-    <strong>Python</strong> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/><br>
-     <strong>Shell script</strong><img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="Shell Scripting" width="40" height="40"/>
-</p>
-
-<h3 align="left">🛠️ Tools & Platforms</h3>
-<p align="left">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="40" height="40"/>
-      <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="40" height="40"/>
-      <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original-wordmark.svg" alt="Terraform" width="40" height="40"/>
-      <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/>
-      <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub" width="40" height="40"/>
-      <img src="https://www.vectorlogo.zone/logos/ansible/ansible-icon.svg" alt="Ansible" width="40" height="40"/>
-</p>
-
----
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=gaikwadsunayana&show_icons=true&theme=tokyonight" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaikwadsunayana&layout=compact&theme=gruvbox" />
+  <img src="https://github.com/gaikwadsunayana/gaikwadsunayana/blob/master/Banner.png" alt="Sunayana Gaikwad - DevOps Engineer Banner" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sunayana-gaikwad/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  </a>
+  <a href="https://github.com/gaikwadsunayana">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+  <a href="https://medium.com/@Sunayanagaikwad">
+    <img src="https://img.shields.io/badge/Medium-Read%20Articles-black?style=for-the-badge&logo=medium" alt="Medium">
+  </a>
 </p>
 
 ---
 
-## 🏆 Achievements & Extracurricular Activities
+## 👩‍💻 About Me
 
-- 🥈 **Second Place** – *AVISHKAR 2022 (Zonal Level)*  
-- 🥉 **Third Place** – *Smart India Hackathon 2023 (Inter-department)*  
+I'm a **DevOps Engineer and AWS Certified CloudOps Engineer** passionate about building, automating and managing cloud infrastructure.
 
-### 💼 Extracurriculars & Leadership
+I have hands-on experience working with AWS services, CI/CD pipelines, containerization, infrastructure automation and cloud operations.
 
-- 👩‍💻 **Technical Volunteer** – *LinuxWorld Informatics Pvt. Ltd.*  
-  ▪️ Contributed to a **7-day corporate training** program for **Deloitte** (Jan 2025)
+I enjoy solving infrastructure challenges, automating repetitive tasks and exploring ways to make deployments more reliable and efficient.
 
-- 🤝 **Team Secretary** – *DAEXUS Tech Club*  
-  ▪️ Coordinated events, handled outreach, and managed technical sessions  
-
-- 🚀 **Team Leader** – *ARTH School of Technologies*  
-  ▪️  Led a collaborative team project during **intensive DevOps & Cloud training** under *Vimal Daga Sir*, focusing on real-time problem solving and innovation
-
-- 🎓 **Seminar Host** – *Git & GitHub Workshop for Juniors*  
-  ▪️ Conducted a complete **hands-on session** covering version control, Git commands, GitHub workflows, and team collaboration
+- ☁️ Hands-on experience with AWS cloud infrastructure and services.
+- ⚙️ Experience working with cloud operations, tickets and SSL/TLS certificates.
+- 🐳 Working with Docker, Kubernetes and container orchestration.
+- 🚀 Building and understanding CI/CD workflows using Jenkins and GitHub Actions.
+- 🏗️ Infrastructure as Code using Terraform.
+- 🐍 Python and Boto3 for cloud automation.
+- 🎯 Open to DevOps Engineer and Cloud Engineer opportunities.
 
 ---
 
-## 💼 Experience
+## 🏆 Certifications
 
-**👩‍💻 DevOps Engineer Trainee**  
-📍 *LinuxWorld Informatics Pvt. Ltd.* | 🗓️ Sep 2022 – Sep 2023  
+<p>
+  <img src="https://img.shields.io/badge/AWS-Certified%20CloudOps%20Engineer%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certification">
+</p>
 
-- ⚙️ Hands-on experience in **AWS (EC2, S3, RDS, IAM, Lambda, VPC, CloudWatch, API Gateway, CloudFront)**  
-- 📦 Worked on **Docker, Kubernetes, Jenkins, Ansible, Terraform, Git, GitHub, Linux (Ubuntu/RedHat), Python, Bash/Shell Scripting**  
-- 🚀 Built & deployed CI/CD pipelines, managed infrastructure using IaC, and automated workflows
-
----
-
-
-## 🌐 Let's Connect
-- 🐙 **GitHub**: [gaikwadsunayana](https://github.com/gaikwadsunayana)  
-- 💼 **LinkedIn**: [Sunayana Gaikwad](www.linkedin.com/in/sunayana-gaikwad/)  
-- 📬 **Email**: [sunayanagaikwad1536@gmail.com](mailto:sunayanagaikwad1536@gmail.com)
+**AWS Certified CloudOps Engineer – Associate**
 
 ---
 
+## 🛠️ Technical Skills
 
-<h3 align="center">🧠 Code. Automate. Deploy. Scale. <br/> Like a Machine with a Human Touch. 🤖❤️</h3>
+### ☁️ Cloud Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=aws" alt="AWS">
+</p>
 
+### 🐳 Containers & Orchestration
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes" alt="Docker and Kubernetes">
+</p>
 
+### ⚙️ CI/CD & Automation
+<p>
+  <img src="https://skillicons.dev/icons?i=jenkins,githubactions,ansible" alt="Jenkins, GitHub Actions and Ansible">
+</p>
 
+### 🏗️ Infrastructure as Code
+<p>
+  <img src="https://skillicons.dev/icons?i=terraform" alt="Terraform">
+</p>
+
+### 🐍 Programming & Scripting
+<p>
+  <img src="https://skillicons.dev/icons?i=python,bash" alt="Python and Bash">
+</p>
+
+### 🐧 Operating Systems & Version Control
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,git,github" alt="Linux, Git and GitHub">
+</p>
+
+### 📊 Monitoring & Observability
+
+Prometheus | Grafana | OpenTelemetry | AWS CloudWatch
+
+---
+
+## 🚀 Featured Projects
+
+### 1. AWS Cloud Cost Optimization – EBS Snapshot Cleanup
+
+**Technologies:** AWS Lambda | Python | Boto3 | EC2 | EBS
+
+- Automated cleanup of stale and unattached EBS snapshots.
+- Used Python Boto3 and AWS Lambda for resource management.
+- Focused on reducing unnecessary AWS storage costs.
+
+### 2. Flask & MySQL Application on Kubernetes
+
+**Technologies:** Docker | Kubernetes | Helm | AWS EKS | Jenkins
+
+- Containerized a Flask application and MySQL database.
+- Implemented application deployment using Kubernetes.
+- Worked with Helm and Kubernetes manifests.
+- Explored scalable application deployment on AWS EKS.
+
+🔗 [View Repository – Two-tier Project](https://github.com/gaikwadsunayana/Two-tier-Project)
+
+### 3. Terraform – AWS Static Website Hosting
+
+**Technologies:** Terraform | AWS | S3
+
+- Provisioned AWS infrastructure using Terraform.
+- Automated static website hosting on Amazon S3.
+- Practiced Infrastructure as Code principles.
+
+🔗 [View Repository – Terraform Static Website](https://github.com/gaikwadsunayana/Hosting_staticWebsite_using_Terraform)
+
+---
+
+## 💼 Professional Experience
+
+### DevOps Engineer | US-based Organization
+
+- Worked primarily with AWS cloud services.
+- Handled cloud operations tickets and certificate-related tasks.
+- Worked with Amazon Route 53 and CloudFront.
+- Gained practical exposure to cloud infrastructure operations and troubleshooting.
+
+### DevOps & Cloud Trainee | LinuxWorld Informatics Pvt. Ltd.
+
+**September 2022 – September 2023**
+
+- Worked on hands-on DevOps and Cloud projects.
+- Practiced AWS, Docker, Kubernetes, Jenkins, Terraform and Ansible.
+- Explored CI/CD pipeline implementation and infrastructure automation.
+- Learned industry-level DevOps and Cloud practices through real-time projects.
+
+---
+
+## 🏅 Achievements & Leadership
+
+- 🥈 **Second Place** – AVISHKAR 2022 (Zonal Level).
+- 🥉 **Third Place** – Smart India Hackathon 2023 (Inter-department).
+
+### Leadership & Community Involvement
+
+- **Technical Volunteer – LinuxWorld Informatics Pvt. Ltd.**
+  - Contributed to a 7-day corporate training program for Deloitte (January 2025).
+
+- **Team Secretary – DAEXUS Tech Club**
+  - Coordinated events, outreach and technical sessions.
+
+- **Team Leader – ARTH School of Technologies**
+  - Led a collaborative team project during DevOps and Cloud training.
+
+- **Seminar Host – Git & GitHub Workshop**
+  - Conducted a hands-on session for juniors covering Git commands, version control and GitHub workflows.
+
+---
+
+## 📚 Currently Exploring
+
+- Python Automation with Boto3.
+- Advanced AWS Cloud Operations.
+- Kubernetes and Container Orchestration.
+- Infrastructure as Code.
+- GitOps and CI/CD Automation.
+- Monitoring and Observability.
+- Site Reliability Engineering.
+
+---
+
+## 🤝 Let's Connect
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/sunayana-gaikwad/">
+    <img src="https://img.shields.io/badge/LinkedIn-Sunayana%20Gaikwad-blue?style=flat-square&logo=linkedin" alt="LinkedIn">
+  </a>
+  <a href="https://github.com/gaikwadsunayana">
+    <img src="https://img.shields.io/badge/GitHub-gaikwadsunayana-black?style=flat-square&logo=github" alt="GitHub">
+  </a>
+  <a href="mailto:sunayanagaikwad1536@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=flat-square&logo=gmail" alt="Email">
+  </a>
+</p>
+
+<p align="center">
+  <b>Code. Automate. Deploy. Scale.</b><br>
+  Building reliable infrastructure, one automation at a time. 🚀
+</p>
